@@ -15,7 +15,6 @@ public class User {
     @Column(nullable = false, unique = true)
     private String email;
 
-    // JPA needs a no-args constructor
     public User() {}
 
     public User(String name, String email) {
